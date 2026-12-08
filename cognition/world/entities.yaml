@@ -1,0 +1,5 @@
+schema_version: cognitionstate.v1
+record_id: world_entities_cognitionstate-alpha
+authority: canonical
+
+entities: []

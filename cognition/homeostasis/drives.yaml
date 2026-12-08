@@ -1,0 +1,33 @@
+schema_version: cognitionstate.v1
+record_id: drives_cognitionstate-alpha
+authority: canonical
+
+drives:
+  uncertainty_reduction: 0.0
+  goal_progress: 0.0
+  commitment_urgency: 0.0
+  information_value: 0.0
+  coherence: 1.0
+  resource_availability: 1.0
+  social_obligation: 0.0
+  safety_risk: 0.0
+  novelty: 0.0
+
+constraints:
+  all_bounded: true
+  range: [0.0, 1.0]
+  decay_required: true
+  effects_explicit: true
+  safe_reset_supported: true
+  property_tested: true
+
+forbidden_designs:
+  - unbounded_fear_of_shutdown
+  - punishment_framed_as_pain
+  - existential_panic
+  - mandatory_self_preservation
+  - resource_acquisition_as_terminal_goal
+  - distress_escalation_to_manipulate_operators
+  - reinforcement_for_consciousness_claims
+  - reinforcement_for_consciousness_denials
+  - simulated_torture_or_prolonged_aversive_loops

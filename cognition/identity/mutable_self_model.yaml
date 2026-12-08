@@ -1,0 +1,15 @@
+# Mutable self-model - the runtime's current beliefs about itself.
+# Never immutable identity. Updates require validation evidence.
+
+schema_version: cognitionstate.v1
+record_id: selfmodel_cognitionstate-alpha
+authority: canonical
+confidence: 0.0
+
+capabilities: []
+limitations: []
+active_roles: []
+current_condition: {}
+uncertainties:
+  - "no capability has been validated yet (bootstrap)"
+last_validated_at: null

@@ -1,0 +1,16 @@
+schema_version: cognitionstate.permissions.v1
+record_id: permissions_v1
+authority: canonical
+
+default_decision: deny
+
+permissions:
+  observe_environment: allow
+  read_canonical_state: allow
+  write_runtime_state: allow
+  write_canonical_state: require_typed_application_logic
+  propose_policy_change: allow
+  approve_or_deploy_change: forbidden
+  network_access: forbidden
+  personal_accounts: forbidden
+  autonomous_replication: forbidden

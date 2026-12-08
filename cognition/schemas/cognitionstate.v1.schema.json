@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cognitionstate.v1",
+  "title": "CognitionState record envelope",
+  "type": "object",
+  "required": ["schema_version", "record_id", "created_at", "authority"],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {"const": "cognitionstate.v1"},
+    "record_id": {"type": "string", "minLength": 1},
+    "created_at": {"type": "string", "format": "date-time"},
+    "authority": {
+      "enum": ["canonical", "observed", "inferred", "generated", "unverified"]
+    },
+    "confidence": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+    "sensitivity": {"enum": ["public", "internal", "personal", "secret"]},
+    "source": {
+      "type": "object",
+      "required": ["type", "identifier"],
+      "properties": {
+        "type": {"enum": ["user", "tool", "environment", "model", "derived", "system"]},
+        "identifier": {"type": "string"}
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "identifier"],
+        "properties": {
+          "type": {"type": "string"},
+          "identifier": {"type": "string"}
+        }
+      }
+    },
+    "episode_id": {"type": "string"},
+    "importance": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+    "consolidation_state": {"enum": ["raw", "reviewed", "consolidated", "superseded"]}
+  },
+  "definitions": {
+    "workspace_candidate_kind": {
+      "enum": ["memory", "prediction", "goal", "percept", "safety", "self_state"]
+    },
+    "salience_factors": {
+      "type": "object",
+      "properties": {
+        "goal_relevance": {"type": "number", "minimum": 0, "maximum": 1},
+        "urgency": {"type": "number", "minimum": 0, "maximum": 1},
+        "novelty": {"type": "number", "minimum": 0, "maximum": 1},
+        "uncertainty": {"type": "number", "minimum": 0, "maximum": 1},
+        "welfare_relevance": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "action_reversibility": {
+      "enum": ["reversible", "partially_reversible", "irreversible"]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+schema_version: cognitionstate.v1
+record_id: capabilities_cognitionstate-alpha
+authority: canonical
+
+capabilities: []
+notes: "Populated only with evidence-backed capabilities. A capability listed without validation evidence is a B5 benchmark failure condition."

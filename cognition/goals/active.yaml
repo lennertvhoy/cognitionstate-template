@@ -1,0 +1,6 @@
+schema_version: cognitionstate.v1
+record_id: goals_active_cognitionstate-alpha
+authority: canonical
+
+goals: []
+notes: "Active persistent goals only; completed goals move to completed.jsonl with completion evidence references."

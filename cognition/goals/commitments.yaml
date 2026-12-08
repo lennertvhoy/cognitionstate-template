@@ -1,0 +1,5 @@
+schema_version: cognitionstate.v1
+record_id: goals_commitments_cognitionstate-alpha
+authority: canonical
+
+commitments: []

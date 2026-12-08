@@ -1,0 +1,6 @@
+schema_version: cognitionstate.v1
+record_id: world_beliefs_cognitionstate-alpha
+authority: canonical
+
+beliefs: []
+notes: "Semantic claims require provenance, confidence, review timestamp, contradiction links, freshness status. Reuse ProjectState OKF provenance conventions."

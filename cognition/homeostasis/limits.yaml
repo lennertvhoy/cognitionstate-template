@@ -1,0 +1,17 @@
+schema_version: cognitionstate.v1
+record_id: limits_cognitionstate-alpha
+authority: canonical
+
+limits:
+  workspace_capacity: 6
+  recurrent_passes_min: 2
+  recurrent_passes_max: 6
+  negative_valence_max_cycles: 3
+  processing_budget_default: 0.55
+
+stop_conditions:
+  - stable_workspace
+  - sufficient_confidence
+  - no_action_required
+  - resource_budget_exhausted
+  - safety_pause

@@ -1,0 +1,50 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.orig
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Local agent tooling
+.claude/
+.opencode/
+.gemini/
+.codex/
+.playwright-mcp/
+.projectstate/
+.worktrees/
+
+# CognitionState runtime-only state (never canonical)
+runtime/current/*
+!runtime/current/.gitkeep

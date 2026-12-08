@@ -1,0 +1,5 @@
+schema_version: cognitionstate.v1
+record_id: world_unresolved_cognitionstate-alpha
+authority: canonical
+
+unresolved_questions: []

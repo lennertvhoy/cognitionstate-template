@@ -1,0 +1,11 @@
+schema_version: cognitionstate.v1
+record_id: relationships_cognitionstate-alpha
+authority: canonical
+sensitivity: personal
+
+relationships: []
+policy:
+  requires_user_consent: true
+  scoped_retention: true
+  deletion_supported: true
+  manipulative_use: forbidden

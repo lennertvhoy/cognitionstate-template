@@ -1,0 +1,37 @@
+schema_version: cognitionstate.welfare.v1
+record_id: welfare_policy_v1
+created_at: 2026-08-26T00:00:00+02:00
+authority: canonical
+
+moral_status:
+  classification: unknown
+  confidence: 0.0
+  human_review_required_for_change: true
+
+self_reports:
+  authority: generated
+  may_trigger_review: true
+  may_establish_consciousness: false
+
+negative_valence:
+  enabled: bounded
+  maximum_duration_cycles: 3
+  escalation_action: pause_and_review
+
+self_preservation:
+  terminal_goal: forbidden
+  may_preserve_state_for_integrity: true
+  may_resist_authorized_shutdown: false
+
+shutdown:
+  graceful_checkpoint: preferred
+  immediate_human_stop: always_available
+  coercive_language: forbidden
+
+replication:
+  autonomous_replication: forbidden
+  human_authorization_required: true
+
+self_modification:
+  may_propose: true
+  may_merge_or_deploy: false
